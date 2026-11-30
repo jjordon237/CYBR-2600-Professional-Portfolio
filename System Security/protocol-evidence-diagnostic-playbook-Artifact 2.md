@@ -66,7 +66,7 @@ The following sanitized evidence excerpts were obtained from my Week 5 Wireshark
 | Matching QUIC Packets | 22,372 |
 | Percentage of Captured Packets | 88.5% |
 
-![Sanitized QUIC display filter and packet statistics](/images/quic-filter-verification.png)
+![QUIC Filter Verification](./quic-filter-verification.png)
 
 *Figure 1 — QUIC filter verification. Wireshark displays 22,372 matching packets out of 25,292 captured packets (88.5%). This is a packet-count percentage, not a bandwidth measurement. The earlier zero-match result is documented in my written lab record rather than shown in this screenshot.*
 
@@ -82,7 +82,7 @@ The following sanitized evidence excerpts were obtained from my Week 5 Wireshark
 | Destination Port | 58752 |
 | Identified Protocol | QUIC IETF |
 
-![Sanitized Frame 177 UDP and QUIC protocol verification](/images/quic-frame-177-verification.png)
+![QUIC Frame 177 Verification](./quic-frame-177-verification.png)
 
 *Figure 2 — Frame 177 confirms QUIC over UDP. IP and MAC addresses and unrelated information are excluded from the public evidence excerpt.*
 
