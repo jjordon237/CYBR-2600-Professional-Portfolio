@@ -1,0 +1,55 @@
+/* James Jordon | Navy / cobalt portfolio theme.
+   Presentation only. The legacy --green variable is an alias for blue. */
+:root {
+  color-scheme: light;
+  --paper: #f1f5fa;
+  --ink: #142337;
+  --muted: #47586f;
+  --line: #ccd8e6;
+  --navy: #142337;
+  --blue: #2459bc;
+  --green: var(--blue);
+  --lime: #a8c8ff;
+  --surface: #ffffff;
+  --soft: #e7effc;
+}
+body { background: var(--paper); color: var(--ink); font-family: 'Segoe UI', system-ui, sans-serif; }
+header { background: var(--navy); color: white; min-height: 76px; margin-top: 20px; padding: 18px 24px; border: 1px solid #263c59; border-radius: 12px; box-shadow: 0 5px 16px #14233712; }
+header .brand { color: white; letter-spacing: -.35px; }
+header nav a { color: #dbe8fa; text-decoration: none; padding: 7px 0; }
+header nav a[aria-current="page"] { color: white; border-bottom: 2px solid #8dbaff; }
+header nav a:hover { color: white; }
+.intro, .heading { padding-top: 40px; }
+.eyebrow { display: inline-block; color: #214eaa; background: #e1ebfc; border: 1px solid #c6d9f7; border-radius: 5px; padding: 6px 10px; font-weight: 650; letter-spacing: 1.1px; }
+h1 { color: var(--navy); letter-spacing: -1.5px; }
+h2 { color: var(--navy); }
+a { color: var(--blue); }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid #2863cc; outline-offset: 3px; }
+header a:focus-visible { outline-color: #b1d0ff; }
+.preview, .viewer, .table-wrap { border-color: var(--line); border-radius: 10px; box-shadow: 0 4px 16px #1423370a; }
+.preview { border-top: 4px solid var(--blue); }
+.button, button { border-radius: 6px; }
+.primary, .toolbar .button:not(.secondary), .filter[aria-pressed=true], .file[aria-current=true], .toolbar .preview-mode[aria-pressed=true] { background: var(--blue); border-color: var(--blue); color: white; }
+button:hover, .button:hover, .file:hover, .filter:hover { background: var(--soft); color: #183d82; }
+.primary:hover, .toolbar .button:not(.secondary):hover, .file[aria-current=true]:hover, .filter[aria-pressed=true]:hover, .toolbar .preview-mode[aria-pressed=true]:hover { background: #194594; color: white; }
+.search-row { background: #e7effc; border: 1px solid #c6d9f7; border-radius: 9px; padding: 14px 16px; }
+input { background: white; border-color: #a8bad2; }
+input::placeholder { color: #596b80; }
+thead { background: var(--navy); color: #fff; }
+tbody tr:nth-child(even) { background: #f7faff; }
+tbody tr:hover { background: #edf4ff; }
+tbody tr.selected { background: #dce9ff; }
+.sidebar { background: #e7eef8; border-color: var(--line); }
+.sidebar .file { color: #374b65; }
+.sidebar .file[aria-current=true] { color: white; }
+.sidebar .file:hover:not([aria-current=true]) { background: #d6e5fc; }
+.sidebar summary { color: #243c5e; }
+#status, .photo-stage.after { color: #214eaa; }
+pre { background: #142337; color: #e7efff; }
+.markdown-body blockquote { border-left-color: #4173ce; }
+.markdown-body code, .markdown-table th, .comparison-photos img { background: #e7eef8; }
+.markdown-body pre code { background: transparent; }
+.markdown-table tr:nth-child(even) { background: #f1f5fa; }
+.brand span, .intro-icon { color: #4173ce; }
+footer { border-color: var(--line); }
+@media(max-width:760px) { header { padding: 14px 16px; margin-top: 12px; } .intro, .heading { padding-top: 30px; } .search-row { padding: 12px; } }
