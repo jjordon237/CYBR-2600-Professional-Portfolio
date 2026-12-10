@@ -16,7 +16,7 @@ title: James Jordon | Cybersecurity Portfolio
 </p>
 <p><strong>Hocking College</strong> · A.A.S. Cybersecurity &amp; Network Systems (expected December 2026)</p>
 <p><strong>Ohio University</strong> · B.A. Psychology</p>
-<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="projects/pdf-download-investigation/">PDF Investigation</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
+<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="#selected-technical-projects">Technical Projects</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
 
 </div>
 
@@ -30,12 +30,6 @@ This portfolio presents selected **academic simulations**, **supervised hands-on
 
 ## Featured Project: Appalachian Valley Medical Center (AVMC)
 
-<div align="center">
-<a href="projects/avmc-hospital-network-capstone/">
-<img src="projects/avmc-hospital-network-capstone/Week%2008/images/avmc-logo.png" alt="Appalachian Valley Medical Center — AVMC project logo" width="310">
-</a>
-</div>
-
 **Simulated Healthcare Network & Cybersecurity Capstone — Cisco Packet Tracer**
 
 Designed, configured, tested, and documented a fictional hospital network using a collapsed-core architecture. The project integrates network segmentation, controlled inter-VLAN connectivity, operational services, healthcare-oriented security policies, and a ransomware incident-response tabletop.
@@ -43,10 +37,9 @@ Designed, configured, tested, and documented a fictional hospital network using 
 **Technical highlights**
 
 - Multilayer switching with VLANs, trunk links, switched virtual interfaces (SVIs), and inter-VLAN routing.
-- Ten operational VLANs covering Administration, Clinical, Imaging/Lab, Medical IoT, Servers, IT Management, Guest, Facilities/BMS, Cold Backup, and Dietary Services.
+- Segmented Administration, Clinical, Imaging/Lab, Medical IoT, Servers, IT Management, Guest, Facilities/BMS, and Cold Backup environments.
 - Access control lists (ACLs) to restrict unnecessary traffic between trust zones.
 - Internal and public-facing web-service simulations, DNS/DHCP, and representative building-management/IoT devices.
-- Subsequent VLAN 100 Dietary Services integration with an 802.1Q uplink, validated inter-VLAN connectivity, and a working internal web portal at `dietary.avmc.org`.
 - Before-and-after Packet Tracer tests documenting recovery-zone reachability and subsequent ACL enforcement.
 - Acceptable Use, Access Control, and Incident Response policies mapped to NIST CSF 2.0.
 - Ransomware tabletop, after-action analysis, corrective actions, and technical evidence.
@@ -54,22 +47,6 @@ Designed, configured, tested, and documented a fictional hospital network using 
 **A key learning outcome:** Creating a separate recovery VLAN did not by itself prevent routed access. Testing exposed the gap; bidirectional ACLs were then applied and tested. The results demonstrate selected network isolation—not backup immutability, full ransomware resistance, or production readiness.
 
 **[Explore the AVMC capstone →](projects/avmc-hospital-network-capstone/)**
-
-## Featured Investigation: PDF Viewer Download Failure
-
-**Web Application Troubleshooting — Microsoft Edge, Browser Developer Tools & HTTP Analysis**
-
-Investigated a reproducible download problem in the ChatGPT document viewer using an evidence-first approach. A direct conversation link downloaded the PDF successfully, but the viewer's download control produced no corresponding Edge Downloads entry. Network inspection showed successful HTTP responses, including JSON download metadata and PDF content headers; **the underlying root cause remains unconfirmed**.
-
-**Technical highlights**
-
-- Used Edge Developer Tools to inspect requests, HTTP status codes, response headers, and JSON metadata.
-- Compared a working direct-link download with a failing viewer-control workflow.
-- Examined `Content-Type: application/pdf` and `Content-Disposition: attachment` without confusing successful responses with a completed browser save.
-- Documented a confirmed workaround, competing hypotheses, investigation limitations, and supporting screenshots.
-- Restricted testing to my own file and authorized browser diagnostics; no security vulnerability or exploit is claimed.
-
-**[Explore the PDF download investigation and evidence →](projects/pdf-download-investigation/)**
 
 ## Supervised Practicum: Computer Lab Infrastructure
 
@@ -79,13 +56,40 @@ The portfolio will include verified deployment evidence and final workstation ou
 
 **[View practicum work →](final-practicum/)**
 
+## Selected Technical Projects
+
+### Python Asset Tagging & Inventory Management
+
+**Collaborative academic project — Python Essentials | Fall 2026**
+
+Collaborated with Cameron Shellenbarger to develop an asset identification and inventory prototype for two Hocking College cybersecurity laboratories. The project connects physical equipment inventory with structured data and automated documentation, creating a foundation for QR-code-based identification.
+
+- Created an inventory covering 154 asset records across the corrected project archives and five equipment categories.
+- Used Python, CSV data, and HTML generation to produce individual mobile-friendly equipment pages.
+- Incorporated equipment imagery and stable asset identifiers to support identification and documentation.
+- Reviewed inventory consistency, missing pages, image references, and portability of file paths.
+
+**Status:** Prototype in development. Combined inventory reconciliation, interactive search, and end-to-end QR-code deployment remain to be verified. The inventory count reflects the project archives, not an independent audit or production deployment.
+
+**Contributors:** James Jordon and Cameron Shellenbarger. Individual contributions and course-required AI disclosures are documented separately as applicable.
+
+### AWS Server Management & Infrastructure
+
+Configured and tested Amazon Linux 2023 and Windows Server 2022 EC2 environments in course labs. Documented nginx and IIS services, Windows share permissions, XFS and NTFS storage, network access controls, and Bash/PowerShell health checks. Compared expected behavior with observed results and documented troubleshooting and retesting. Backup and recovery work remains in progress.
+
+### Security Operations & Incident Response
+
+Developed academic SOC investigation and incident triage documentation, including an escalation playbook, evidence handling, and analyst handoffs. Emphasized scope, authorization, evidence-supported conclusions, and clear escalation decisions. These artifacts represent authorized coursework and simulations, not production incident-response engagements.
+
+**[Explore the cybersecurity coursework and playbook →](https://github.com/jjordon237/Hocking-College-Cybersecurity-Playbook)**
+
 ## Additional Work & Evidence
 
 | Portfolio area | What it demonstrates |
 | --- | --- |
-| [National Cyber League / Cyber Skyline](Competitions/Cyber%20Skyline/) | Four verified competition participations; individual and team scouting reports, OSINT, cryptography, and network analysis |
-| [PDF Download Investigation](projects/pdf-download-investigation/) | Browser DevTools, HTTP diagnostics, controlled reproduction, and documented findings |
+| [National Cyber League / Cyber Skyline](Competitions/Cyber_Skyline/) | Four verified competition participations; individual and team scouting reports, OSINT, cryptography, and network analysis |
 | [Technical Work](technical-work/) | Security labs, networking, troubleshooting, and technical documentation |
+| [Cybersecurity Coursework & Playbook](https://github.com/jjordon237/Hocking-College-Cybersecurity-Playbook) | Python coursework, server management, network security, and incident response artifacts |
 | [KC7 Cyber Investigations](k7-cyber/) | Investigation methods, log analysis, and evidence-based findings |
 | [Forage Job Simulations](Forage/) | Employer-designed virtual tasks and completed simulation evidence |
 | [Career Materials](career-materials/) | Résumé, professional background, and career-development materials |
@@ -106,7 +110,7 @@ Participated in four National Cyber League (NCL) competitions during Fall 2025 a
 
 Areas practiced include open-source intelligence (OSINT), password security, cryptography, log analysis, and network traffic analysis. Team results reflect shared performance, not individual rankings.
 
-**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber%20Skyline/)**
+**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber_Skyline/)**
 
 ## Selected Training & Recognition
 
@@ -121,10 +125,11 @@ Credentials are identified as completed, in progress, or planned; simulation cer
 
 **Networking:** TCP/IP, VLANs, subnetting, Cisco Packet Tracer, DNS, DHCP, switching, routing, and ACL testing.  
 **Security:** Incident-response fundamentals, access control, network segmentation, vulnerability analysis, risk assessment, and security policy.  
-**Systems & tools:** Windows, Linux, Wireshark, VirtualBox, Nmap, Git/GitHub, and technical documentation.  
+**Systems & tools:** Windows Server, Linux, AWS EC2, nginx, IIS, Wireshark, VirtualBox, Nmap, Git/GitHub, and technical documentation.  
+**Programming & automation:** Python fundamentals, CSV processing, HTML generation, Bash and PowerShell health checks, and structured inventory documentation.  
 **Governance:** NIST CSF 2.0 mapping, AI-use considerations, privacy, ethics, and organizational accountability.
 
-My skills continue to develop through formal coursework, guided labs, independent practice, and review. Python and advanced networking coursework are part of my upcoming studies.
+My skills continue to develop through formal coursework, guided labs, independent practice, and review. Recent coursework includes Python programming, server administration, and security operations analysis; project completion and certification status are represented separately.
 
 ## How I Document Projects
 
