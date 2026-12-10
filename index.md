@@ -70,7 +70,7 @@ Investigated a reproducible download problem in the ChatGPT document viewer usin
 
 Explore the equipment directory developed with Cameron Shellenbarger. Search the supplied asset records by ID, name, equipment type, room, or department. Open individual mobile-friendly asset pages, copy their direct URLs for QR labels, or browse the project source and CSV files. The web directory is adapted from Cameron's AI-assisted site kit.
 
-<div style="border:1px solid #a8b3c0;border-radius:8px;padding:18px;margin:16px 0;">
+<div class="asset-home-card" style="border:1px solid #a8b3c0;border-radius:8px;padding:18px;margin:16px 0;">
   <p><strong>157 included asset pages · Two laboratories · Six equipment categories</strong></p>
   <p><a href="asset-tagging/index.html"><strong>Open searchable asset directory →</strong></a> · <a href="asset-tagging/files.html?folder=coursework%2FAssetTagging">Browse project file library →</a></p>
   <form action="asset-tagging/index.html#asset-list" method="get" role="search">

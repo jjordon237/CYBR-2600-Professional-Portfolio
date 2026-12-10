@@ -11,7 +11,67 @@
 
 .markdown-body{font-size:16px;line-height:1.8;overflow-wrap:anywhere;min-width:0}.markdown-body>:first-child{margin-top:0}.markdown-body h1,.markdown-body h2,.markdown-body h3,.markdown-body h4,.markdown-body h5,.markdown-body h6{line-height:1.35;letter-spacing:-.4px;margin:1.5em 0 .6em;scroll-margin-top:24px}.markdown-body h1{font-size:32px;border-bottom:1px solid var(--line);padding-bottom:12px}.markdown-body h2{font-size:25px;border-bottom:1px solid var(--line);padding-bottom:8px}.markdown-body h3{font-size:21px}.markdown-body h4{font-size:18px}.markdown-body h5,.markdown-body h6{font-size:16px}.markdown-body p{margin:1em 0}.markdown-body a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.markdown-body ul,.markdown-body ol{padding-left:1.6em}.markdown-body li{margin:.35em 0}.markdown-body li>p{margin:.5em 0}.markdown-body blockquote{margin:1.3em 0;border-left:4px solid #71933e;padding:1px 18px;color:var(--muted);background:var(--paper)}.markdown-body code{font: .88em/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;background:#edf0e7;border-radius:4px;padding:2px 5px}.markdown-body pre{max-width:100%;white-space:pre;overflow-wrap:normal}.markdown-body pre code{background:none;color:inherit;padding:0;font-size:inherit}.markdown-body img{display:block;max-width:100%;height:auto;margin:18px 0;border-radius:6px}.markdown-body hr{border:0;border-top:1px solid var(--line);margin:28px 0}.markdown-table{max-width:100%;overflow-x:auto;margin:20px 0}.markdown-table table{border-collapse:collapse;min-width:100%;font-size:14px;line-height:1.6}.markdown-table th,.markdown-table td{border:1px solid var(--line);padding:11px 14px;text-align:left;min-width:130px}.markdown-table th{background:#edf0e7;font-weight:650}.markdown-table tr:nth-child(even){background:#f7f7f2}.markdown-body input[type=checkbox]{width:auto;margin:0 .3em 0 0;padding:0;accent-color:var(--green);vertical-align:middle}.markdown-task{list-style:none}.toolbar .preview-mode[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}@media(max-width:760px){.markdown-body{font-size:15px}.markdown-body h1{font-size:27px}.markdown-body h2{font-size:23px}}
 </style>
-<link rel="stylesheet" href="assets/css/portfolio-theme.css">
+<style id="portfolio-theme">
+/* James Jordon | Navy / cobalt portfolio theme.
+   Presentation only. The legacy --green variable is an alias for blue. */
+:root {
+  color-scheme: light;
+  --paper: #f1f5fa;
+  --ink: #142337;
+  --muted: #47586f;
+  --line: #ccd8e6;
+  --navy: #142337;
+  --blue: #2459bc;
+  --green: var(--blue);
+  --lime: #a8c8ff;
+  --surface: #ffffff;
+  --soft: #e7effc;
+}
+body { background: var(--paper); color: var(--ink); font-family: 'Segoe UI', system-ui, sans-serif; }
+header { background: var(--navy); color: white; min-height: 76px; margin-top: 20px; padding: 18px 24px; border: 1px solid #263c59; border-radius: 12px; box-shadow: 0 5px 16px #14233712; }
+header .brand { color: white; letter-spacing: -.35px; }
+header nav a { color: #dbe8fa; text-decoration: none; padding: 7px 0; }
+header nav a[aria-current="page"] { color: white; border-bottom: 2px solid #8dbaff; }
+header nav a:hover { color: white; }
+.intro, .heading { padding-top: 40px; }
+.eyebrow { display: inline-block; color: #214eaa; background: #e1ebfc; border: 1px solid #c6d9f7; border-radius: 5px; padding: 6px 10px; font-weight: 650; letter-spacing: 1.1px; }
+h1 { color: var(--navy); letter-spacing: -1.5px; }
+h2 { color: var(--navy); }
+a { color: var(--blue); }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid #2863cc; outline-offset: 3px; }
+header a:focus-visible { outline-color: #b1d0ff; }
+.preview, .viewer, .table-wrap { border-color: var(--line); border-radius: 10px; box-shadow: 0 4px 16px #1423370a; }
+.preview { border-top: 4px solid var(--blue); }
+.button, button { border-radius: 6px; }
+.primary, .toolbar .button:not(.secondary), .filter[aria-pressed=true], .file[aria-current=true], .toolbar .preview-mode[aria-pressed=true] { background: var(--blue); border-color: var(--blue); color: white; }
+button:hover, .button:hover, .file:hover, .filter:hover { background: var(--soft); color: #183d82; }
+.primary:hover, .toolbar .button:not(.secondary):hover, .file[aria-current=true]:hover, .filter[aria-pressed=true]:hover, .toolbar .preview-mode[aria-pressed=true]:hover { background: #194594; color: white; }
+.search-row { background: #e7effc; border: 1px solid #c6d9f7; border-radius: 9px; padding: 14px 16px; }
+input { background: white; border-color: #a8bad2; }
+input::placeholder { color: #596b80; }
+thead { background: var(--navy); color: #fff; }
+tbody tr:nth-child(even) { background: #f7faff; }
+tbody tr:hover { background: #edf4ff; }
+tbody tr.selected { background: #dce9ff; }
+.sidebar { background: #e7eef8; border-color: var(--line); }
+.sidebar .file { color: #374b65; }
+.sidebar .file[aria-current=true] { color: white; }
+.sidebar .file:hover:not([aria-current=true]) { background: #d6e5fc; }
+.sidebar summary { color: #243c5e; }
+#status, .photo-stage.after { color: #214eaa; }
+pre { background: #142337; color: #e7efff; }
+.markdown-body blockquote { border-left-color: #4173ce; }
+.markdown-body code, .markdown-table th, .comparison-photos img { background: #e7eef8; }
+.markdown-body pre code { background: transparent; }
+.markdown-table tr:nth-child(even) { background: #f1f5fa; }
+.brand span, .intro-icon { color: #4173ce; }
+footer { border-color: var(--line); }
+@media(max-width:760px) { header { padding: 14px 16px; margin-top: 12px; } .intro, .heading { padding-top: 30px; } .search-row { padding: 12px; } }
+
+/* Sitewide visual refinements. */
+body{border-top:0}header{border-bottom:4px solid #4173ce}.brand{font-weight:750}.intro h1,.heading h1{letter-spacing:-1.3px} .skip{color:#194caa} .row-actions .button{color:#194caa} @media(max-width:600px){header nav{gap:12px;flex-wrap:wrap}}
+
+</style>
 </head>
 <body>
 <header><a class="brand" href="../">James Jordon | Portfolio home</a><nav aria-label="Project navigation"><a href="index.html">Asset Directory</a><a href="files.html" aria-current="page">File Library</a></nav></header>

@@ -53,3 +53,6 @@ pre { background: #142337; color: #e7efff; }
 .brand span, .intro-icon { color: #4173ce; }
 footer { border-color: var(--line); }
 @media(max-width:760px) { header { padding: 14px 16px; margin-top: 12px; } .intro, .heading { padding-top: 30px; } .search-row { padding: 12px; } }
+
+/* Sitewide visual refinements. */
+body{border-top:0}header{border-bottom:4px solid #4173ce}.brand{font-weight:750}.intro h1,.heading h1{letter-spacing:-1.3px} .skip{color:#194caa} .row-actions .button{color:#194caa} @media(max-width:600px){header nav{gap:12px;flex-wrap:wrap}}

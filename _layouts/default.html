@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title | default: 'James Jordon | Cybersecurity Portfolio' | escape }}</title>
+<style>{% include portfolio-site.css %}</style>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="site-nav">
+<a class="site-brand" href="{{ '/' | relative_url }}">James Jordon · Cybersecurity Portfolio</a>
+<nav aria-label="Portfolio navigation">
+<a href="{{ '/' | relative_url }}">Home</a>
+<a href="{{ '/projects/avmc-hospital-network-capstone/' | relative_url }}">AVMC Capstone</a>
+<a href="{{ '/asset-tagging/index.html' | relative_url }}">Asset Directory</a>
+<a href="{{ '/asset-tagging/files.html' | relative_url }}">File Library</a>
+<a href="{{ '/final-practicum/' | relative_url }}">Practicum</a>
+<a href="{{ '/career-materials/' | relative_url }}">Career</a>
+</nav></div></header>
+<main class="site-main" id="main-content">{{ content }}</main>
+<footer class="site-footer"><span>James Jordon · Cybersecurity &amp; Network Systems</span><a href="https://github.com/jjordon237/CYBR-2600-Professional-Portfolio">View source on GitHub</a></footer>
+</body></html>
