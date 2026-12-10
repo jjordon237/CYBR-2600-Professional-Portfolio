@@ -16,7 +16,7 @@ title: James Jordon | Cybersecurity Portfolio
 </p>
 <p><strong>Hocking College</strong> · A.A.S. Cybersecurity &amp; Network Systems (expected December 2026)</p>
 <p><strong>Ohio University</strong> · B.A. Psychology</p>
-<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="projects/pdf-download-investigation/">PDF Investigation</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
+<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="projects/pdf-download-investigation/">PDF Investigation</a> · <a href="asset-tagging/index.html">Asset Directory</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
 
 </div>
 
@@ -71,6 +71,26 @@ Investigated a reproducible download problem in the ChatGPT document viewer usin
 
 **[Explore the PDF download investigation and evidence →](projects/pdf-download-investigation/)**
 
+## Python Asset Tagging & Inventory Management
+
+**Collaborative equipment inventory prototype — Python Essentials | Fall 2026**
+
+Explore the equipment directory developed with Cameron Shellenbarger. Search the supplied asset records by ID, name, equipment type, room, or department. Open individual mobile-friendly asset pages, copy their direct URLs for QR labels, or browse the project source and CSV files. The web directory is adapted from Cameron's AI-assisted site kit.
+
+<div style="border:1px solid #a8b3c0;border-radius:8px;padding:18px;margin:16px 0;">
+  <p><strong>157 included asset pages · Two laboratories · Six equipment categories</strong></p>
+  <p><a href="asset-tagging/index.html"><strong>Open searchable asset directory →</strong></a> · <a href="asset-tagging/files.html?folder=coursework%2FAssetTagging">Browse project file library →</a></p>
+  <form action="asset-tagging/index.html#asset-list" method="get" role="search">
+    <label for="homepage-asset-search"><strong>Find an asset</strong></label>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
+      <input id="homepage-asset-search" type="search" name="q" placeholder="Try 354-CH-001, Monitor, or JL357" style="flex:1;min-width:200px;padding:8px;">
+      <button type="submit" style="padding:8px 14px;cursor:pointer;">Search assets</button>
+    </div>
+  </form>
+</div>
+
+The 157 directory pages include three records not yet present in the supplied CSVs. Counts represent supplied records, not a completed physical audit. Live deployment and physical QR-label validation remain separate checks.
+
 ## Supervised Practicum: Computer Lab Infrastructure
 
 Participated in the redesign and physical deployment of **two Hocking College computer labs**, including workstation relocation, installation and connection of Alienware systems, cable organization, and functional verification. The practicum connects classroom networking concepts to real equipment handling, deployment discipline, troubleshooting, and documentation.
@@ -124,7 +144,7 @@ Credentials are identified as completed, in progress, or planned; simulation cer
 **Systems & tools:** Windows, Linux, Wireshark, VirtualBox, Nmap, Git/GitHub, and technical documentation.  
 **Governance:** NIST CSF 2.0 mapping, AI-use considerations, privacy, ethics, and organizational accountability.
 
-My skills continue to develop through formal coursework, guided labs, independent practice, and review. Python and advanced networking coursework are part of my upcoming studies.
+My skills continue to develop through formal coursework, guided labs, independent practice, and review. Recent coursework includes Python programming, server administration, and security operations analysis.
 
 ## How I Document Projects
 

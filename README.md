@@ -11,7 +11,7 @@
 </p>
 <p><strong>Hocking College</strong> · A.A.S. Cybersecurity &amp; Network Systems (expected December 2026)</p>
 <p><strong>Ohio University</strong> · B.A. Psychology</p>
-<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="#selected-technical-projects">Technical Projects</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
+<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="asset-tagging/">Asset Directory Files</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="#selected-technical-projects">Technical Projects</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
 
 </div>
 
@@ -59,14 +59,16 @@ The portfolio will include verified deployment evidence and final workstation ou
 
 Collaborated with Cameron Shellenbarger to develop an asset identification and inventory prototype for two Hocking College cybersecurity laboratories. The project connects physical equipment inventory with structured data and automated documentation, creating a foundation for QR-code-based identification.
 
-- Created an inventory covering 154 asset records across the corrected project archives and five equipment categories.
+- The supplied site kit contains 157 asset HTML pages across two labs and six equipment categories; the two CSVs contain 154 records.
 - Used Python, CSV data, and HTML generation to produce individual mobile-friendly equipment pages.
 - Incorporated equipment imagery and stable asset identifiers to support identification and documentation.
 - Reviewed inventory consistency, missing pages, image references, and portability of file paths.
 
-**Status:** Prototype in development. Combined inventory reconciliation, interactive search, and end-to-end QR-code deployment remain to be verified. The inventory count reflects the project archives, not an independent audit or production deployment.
+**Status:** Searchable static website integrated from Cameron’s AI-assisted site kit. The supplied HTML and CSV records still require reconciliation; live GitHub Pages deployment and physical QR-code scanning remain unverified.
 
-**Contributors:** James Jordon and Cameron Shellenbarger. Individual contributions and course-required AI disclosures are documented separately as applicable.
+**[Open the asset directory (GitHub Pages)](https://jjordon237.github.io/CYBR-2600-Professional-Portfolio/asset-tagging/index.html)** · [Project files](asset-tagging/) · [Project documentation](projects/asset%20tagging/README.md). The Pages link assumes the default repository URL and root publishing source.
+
+**Contributors:** James Jordon and Cameron Shellenbarger. The browser directory and file library were supplied by Cameron as an AI-assisted site kit; integrating them into this portfolio was AI-assisted. Course-required AI disclosures and individual contributions must be documented separately.
 
 ### AWS Server Management & Infrastructure
 
