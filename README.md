@@ -11,7 +11,7 @@
 </p>
 <p><strong>Hocking College</strong> · A.A.S. Cybersecurity &amp; Network Systems (expected December 2026)</p>
 <p><strong>Ohio University</strong> · B.A. Psychology</p>
-<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
+<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="#selected-technical-projects">Technical Projects</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
 
 </div>
 
@@ -51,12 +51,40 @@ The portfolio will include verified deployment evidence and final workstation ou
 
 **[View practicum work →](final-practicum/)**
 
+## Selected Technical Projects
+
+### Python Asset Tagging & Inventory Management
+
+**Collaborative academic project — Python Essentials | Fall 2026**
+
+Collaborated with Cameron Shellenbarger to develop an asset identification and inventory prototype for two Hocking College cybersecurity laboratories. The project connects physical equipment inventory with structured data and automated documentation, creating a foundation for QR-code-based identification.
+
+- Created an inventory covering 154 asset records across the corrected project archives and five equipment categories.
+- Used Python, CSV data, and HTML generation to produce individual mobile-friendly equipment pages.
+- Incorporated equipment imagery and stable asset identifiers to support identification and documentation.
+- Reviewed inventory consistency, missing pages, image references, and portability of file paths.
+
+**Status:** Prototype in development. Combined inventory reconciliation, interactive search, and end-to-end QR-code deployment remain to be verified. The inventory count reflects the project archives, not an independent audit or production deployment.
+
+**Contributors:** James Jordon and Cameron Shellenbarger. Individual contributions and course-required AI disclosures are documented separately as applicable.
+
+### AWS Server Management & Infrastructure
+
+Configured and tested Amazon Linux 2023 and Windows Server 2022 EC2 environments in course labs. Documented nginx and IIS services, Windows share permissions, XFS and NTFS storage, network access controls, and Bash/PowerShell health checks. Compared expected behavior with observed results and documented troubleshooting and retesting. Backup and recovery work remains in progress.
+
+### Security Operations & Incident Response
+
+Developed academic SOC investigation and incident triage documentation, including an escalation playbook, evidence handling, and analyst handoffs. Emphasized scope, authorization, evidence-supported conclusions, and clear escalation decisions. These artifacts represent authorized coursework and simulations, not production incident-response engagements.
+
+**[Explore the cybersecurity coursework and playbook →](https://github.com/jjordon237/Hocking-College-Cybersecurity-Playbook)**
+
 ## Additional Work & Evidence
 
 | Portfolio area | What it demonstrates |
 | --- | --- |
 | [National Cyber League / Cyber Skyline](Competitions/Cyber_Skyline/) | Four verified competition participations; individual and team scouting reports, OSINT, cryptography, and network analysis |
 | [Technical Work](technical-work/) | Security labs, networking, troubleshooting, and technical documentation |
+| [Cybersecurity Coursework & Playbook](https://github.com/jjordon237/Hocking-College-Cybersecurity-Playbook) | Python coursework, server management, network security, and incident response artifacts |
 | [KC7 Cyber Investigations](k7-cyber/) | Investigation methods, log analysis, and evidence-based findings |
 | [Forage Job Simulations](Forage/) | Employer-designed virtual tasks and completed simulation evidence |
 | [Career Materials](career-materials/) | Résumé, professional background, and career-development materials |
@@ -77,7 +105,7 @@ Participated in four National Cyber League (NCL) competitions during Fall 2025 a
 
 Areas practiced include open-source intelligence (OSINT), password security, cryptography, log analysis, and network traffic analysis. Team results reflect shared performance, not individual rankings.
 
-**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber%20Skyline/)**
+**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber_Skyline/)**
 
 ## Selected Training & Recognition
 
@@ -92,10 +120,11 @@ Credentials are identified as completed, in progress, or planned; simulation cer
 
 **Networking:** TCP/IP, VLANs, subnetting, Cisco Packet Tracer, DNS, DHCP, switching, routing, and ACL testing.  
 **Security:** Incident-response fundamentals, access control, network segmentation, vulnerability analysis, risk assessment, and security policy.  
-**Systems & tools:** Windows, Linux, Wireshark, VirtualBox, Nmap, Git/GitHub, and technical documentation.  
+**Systems & tools:** Windows Server, Linux, AWS EC2, nginx, IIS, Wireshark, VirtualBox, Nmap, Git/GitHub, and technical documentation.  
+**Programming & automation:** Python fundamentals, CSV processing, HTML generation, Bash and PowerShell health checks, and structured inventory documentation.  
 **Governance:** NIST CSF 2.0 mapping, AI-use considerations, privacy, ethics, and organizational accountability.
 
-My skills continue to develop through formal coursework, guided labs, independent practice, and review. Python and advanced networking coursework are part of my upcoming studies.
+My skills continue to develop through formal coursework, guided labs, independent practice, and review. Recent coursework includes Python programming, server administration, and security operations analysis; project completion and certification status are represented separately.
 
 ## How I Document Projects
 
