@@ -1,148 +1,145 @@
-<div align="center">
-
-<h1>James Jordon</h1>
-<h3>CYBERSECURITY &amp; NETWORK SYSTEMS</h3>
-<p><strong>Security Analysis · Incident Response · Network Infrastructure · Governance &amp; Risk</strong></p>
-<p>
-<img src="https://img.shields.io/badge/PROGRAM-CYBERSECURITY_%26_NETWORK_SYSTEMS-2563EB?style=flat-square&amp;labelColor=101827" alt="Program">
-<img src="https://img.shields.io/badge/GPA-3.93-15803D?style=flat-square&amp;labelColor=101827" alt="GPA">
-<img src="https://img.shields.io/badge/PRACTICUM-CYBR--2600-2563EB?style=flat-square&amp;labelColor=101827" alt="Practicum">
-<img src="https://img.shields.io/badge/GRADUATION-DEC_2026-475569?style=flat-square&amp;labelColor=101827" alt="Graduation">
-</p>
-<p><strong>Hocking College</strong> · A.A.S. Cybersecurity &amp; Network Systems (expected December 2026)</p>
-<p><strong>Ohio University</strong> · B.A. Psychology</p>
-<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="asset-tagging/">Asset Directory Files</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="#selected-technical-projects">Technical Projects</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
-
-</div>
-
+---
+layout: default
+title: "Python Asset Tagging and Lab Asset Directory"
+permalink: "/projects/asset tagging/index.html"
 ---
 
-## About Me
+# Python Asset Tagging and Lab Asset Directory
 
-I am a cybersecurity and network systems student preparing for entry-level opportunities in security operations, network administration, incident response, and IT support. I bring an interdisciplinary background in psychology, education, social services, and operations to technical problem-solving. My work emphasizes practical testing, clear documentation, responsible decision-making, and the human consequences of security controls.
+Cameron Shellenbarger and James T. Jordon built this project to make equipment records easier to find in Hocking College's cybersecurity labs, JL354 and JL357. Python turns CSV inventory rows into individual equipment webpages. The completed directory brings those pages together with search, previews, images, and direct links for physical QR labels.
 
-This portfolio presents selected **academic simulations**, **supervised hands-on IT experience**, and **professional-development activities**. Projects are documented with their objectives, technical approach, evidence, outcomes, and limitations.
+**Project status:** V3.0 directory working on both contributors' portfolios, with project tests reported successful by the team. The instructor approved the CSV-to-HTML approach for the course project.
 
-## Featured Project: Appalachian Valley Medical Center (AVMC)
+- [Open the Lab Asset Directory](https://jjordon237.github.io/CYBR-2600-Professional-Portfolio/asset-tagging/index.html)
+- [Read the user guide](USER_GUIDE.md)
+- [Browse the photographs and screenshots](IMAGE_INDEX.md)
+- [Read the release notes](RELEASE_NOTES.md)
+- [Browse code and project files](https://jjordon237.github.io/CYBR-2600-Professional-Portfolio/asset-tagging/files.html?folder=coursework%2FAssetTagging)
 
-**Simulated Healthcare Network & Cybersecurity Capstone — Cisco Packet Tracer**
+## The Client and the Problem
 
-Designed, configured, tested, and documented a fictional hospital network using a collapsed-core architecture. The project integrates network segmentation, controlled inter-VLAN connectivity, operational services, healthcare-oriented security policies, and a ransomware incident-response tabletop.
+After extensive research and time within the cybersecurity computer labs over the last year and a half, it was determined that neither lab possessed a working Lab Asset roster. Utilizing Python script, HTML pages, and locally hosted pictures, Cameron and I wanted someone in the cybersecurity labs to be able to identify a piece of equipment without searching through a spreadsheet or asking who last used it. Our project focuses on the specific computer-related assets in rooms JL354 and JL357 in John Light Hall at Hocking College. This includes PCs, monitors, keyboards, and mice as well as ancillary items such as gaming chairs and wall-mounted televisions. Looking at the people that may one day use it in mind, we designed it for the instructors, students, and staff who use and help maintain those rooms as well as a template for other departments to follow.
 
-**Technical highlights**
+An equipment name alone is not always enough, and serial numbers of each piece of equipment may be small or hard to find each and every time. A room can have several keyboards, monitors, or mice of the same model. We needed a way to connect a particular item to its record, show which room it belongs in, and make that information easy to open. Our approach was to give each asset an identifier and a webpage, then connect that webpage to a physical QR label tagged to that specific asset.
 
-- Multilayer switching with VLANs, trunk links, switched virtual interfaces (SVIs), and inter-VLAN routing.
-- Segmented Administration, Clinical, Imaging/Lab, Medical IoT, Servers, IT Management, Guest, Facilities/BMS, and Cold Backup environments.
-- Access control lists (ACLs) to restrict unnecessary traffic between trust zones.
-- Internal and public-facing web-service simulations, DNS/DHCP, and representative building-management/IoT devices.
-- Before-and-after Packet Tracer tests documenting recovery-zone reachability and subsequent ACL enforcement.
-- Acceptable Use, Access Control, and Incident Response policies mapped to NIST CSF 2.0.
-- Ransomware tabletop, after-action analysis, corrective actions, and technical evidence.
+## Why It Matters
 
-**A key learning outcome:** Creating a separate recovery VLAN did not by itself prevent routed access. Testing exposed the gap; bidirectional ACLs were then applied and tested. The results demonstrate selected network isolation—not backup immutability, full ransomware resistance, or production readiness.
+Accurate equipment records help people find what they need and notice when an item is missing, moved, or recorded incorrectly. They also support work beyond the classroom. The [Center for Internet Security's Control 1](https://www.cisecurity.org/controls/inventory-and-control-of-enterprise-assets) calls for organizations to inventory, track, and correct their asset records so they know which devices need protection. That gives our project a practical connection to cybersecurity: knowing what equipment exists is part of knowing what needs attention.
 
-**[Explore the AVMC capstone →](projects/avmc-hospital-network-capstone/)**
+[NIST's IT Asset Management guide, SP 1800-5](https://csrc.nist.gov/pubs/sp/1800/5/final), explains that asset management improves visibility into what assets an organization has, where they are, and how they are used. Our project addresses the identification and location part of that larger problem. Its value is straightforward: make a useful equipment record easier to reach.
 
-## Supervised Practicum: Computer Lab Infrastructure
+## What the Tool Does
 
-Participated in the redesign and physical deployment of **two Hocking College computer labs**, including workstation relocation, installation and connection of Alienware systems, cable organization, and functional verification. The practicum connects classroom networking concepts to real equipment handling, deployment discipline, troubleshooting, and documentation.
+Our Python program reads equipment records and creates an HTML webpage for each asset. Each page shows the asset ID, equipment name or model, type, room, and owning department. Later versions add equipment images and a searchable website directory. A QR label gives someone standing beside the equipment a direct route to its page.
 
-The portfolio will include verified deployment evidence and final workstation outcomes as they are documented.
+The tool publishes recorded information. It does not automatically discover devices, track equipment as it moves, or report whether a computer is working. Someone still needs to check the equipment and keep the records current. We chose this scope so we could build something understandable and useful with the Python skills we were learning.
 
-**[View practicum work →](final-practicum/)**
+## About the Data
 
-## Selected Technical Projects
+The data comes from the lab equipment recorded for this project. The program uses five consistent fields:
 
-### Python Asset Tagging & Inventory Management
+| Field | What it tells the user | Example |
+| --- | --- | --- |
+| `asset_id` | Which individual item the record describes | `KB-009` |
+| `asset_name` | The equipment name or model | Corsair K55 |
+| `asset_type` | The kind of equipment | Keyboard |
+| `location` | The room recorded for the item | JL357 |
+| `owner` | The responsible department | Cybersecurity |
 
-**Collaborative academic project — Python Essentials | Fall 2026**
+We recorded equipment details and the responsible department. The CSV does not include student names, passwords, or account details.
 
-Collaborated with Cameron Shellenbarger to develop an asset identification and inventory prototype for two Hocking College cybersecurity laboratories. The project connects physical equipment inventory with structured data and automated documentation, creating a foundation for QR-code-based identification.
+The V1.0 archive contains 74 CSV rows for JL357 and the basic page generator. Photographs, the JL354 inventory, and the finished directory came in later versions. Our instructor approved this CSV-to-HTML implementation.
 
-- The supplied site kit contains 157 asset HTML pages across two labs and six equipment categories; the two CSVs contain 154 records.
-- Used Python, CSV data, and HTML generation to produce individual mobile-friendly equipment pages.
-- Incorporated equipment imagery and stable asset identifiers to support identification and documentation.
-- Reviewed inventory consistency, missing pages, image references, and portability of file paths.
+## How to Run the Starting Version
 
-**Status:** Searchable static website integrated from Cameron’s AI-assisted site kit. The supplied HTML and CSV records still require reconciliation; live GitHub Pages deployment and physical QR-code scanning remain unverified.
+Extract `AssetTagging(2).zip` and open the `AssetTagging` folder. Keep `main.py` and `assets.csv` together. With Python already installed, open a terminal in that folder and enter:
 
-**[Open the asset directory (GitHub Pages)](https://jjordon237.github.io/CYBR-2600-Professional-Portfolio/asset-tagging/index.html)** · [Project files](asset-tagging/) · [Project documentation](projects/asset%20tagging/README.md). The Pages link assumes the default repository URL and root publishing source.
+```text
+python main.py
+```
 
-**Contributors:** James Jordon and Cameron Shellenbarger. The browser directory and file library were supplied by Cameron as an AI-assisted site kit; integrating them into this portfolio was AI-assisted. Course-required AI disclosures and individual contributions must be documented separately.
+The program creates a `docs` folder and saves the asset pages there. Its output begins:
 
-### AWS Server Management & Infrastructure
+```text
+CSV Headers: ['asset_id', 'asset_name', 'asset_type', 'location', 'owner']
+Created webpage for PC-001
+Created webpage for PC-002
+Created webpage for PC-003
+```
 
-Configured and tested Amazon Linux 2023 and Windows Server 2022 EC2 environments in course labs. Documented nginx and IIS services, Windows share permissions, XFS and NTFS storage, network access controls, and Bash/PowerShell health checks. Compared expected behavior with observed results and documented troubleshooting and retesting. Backup and recovery work remains in progress.
+Open a generated HTML file in a browser to read the record. These instructions are for the original generator. For the completed website and a fresh-download walkthrough, use [USER_GUIDE.md](USER_GUIDE.md).
 
-### Security Operations & Incident Response
+## Development Record
 
-Developed academic SOC investigation and incident triage documentation, including an escalation playbook, evidence handling, and analyst handoffs. Emphasized scope, authorization, evidence-supported conclusions, and clear escalation decisions. These artifacts represent authorized coursework and simulations, not production incident-response engagements.
-
-**[Explore the cybersecurity coursework and playbook →](https://github.com/jjordon237/Hocking-College-Cybersecurity-Playbook)**
-
-## Additional Work & Evidence
-
-| Portfolio area | What it demonstrates |
+| Write-up | Focus |
 | --- | --- |
-| [National Cyber League / Cyber Skyline](Competitions/Cyber_Skyline/) | Four verified competition participations; individual and team scouting reports, OSINT, cryptography, and network analysis |
-| [Technical Work](technical-work/) | Security labs, networking, troubleshooting, and technical documentation |
-| [Cybersecurity Coursework & Playbook](https://github.com/jjordon237/Hocking-College-Cybersecurity-Playbook) | Python coursework, server management, network security, and incident response artifacts |
-| [KC7 Cyber Investigations](k7-cyber/) | Investigation methods, log analysis, and evidence-based findings |
-| [Forage Job Simulations](Forage/) | Employer-designed virtual tasks and completed simulation evidence |
-| [Career Materials](career-materials/) | Résumé, professional background, and career-development materials |
-| [Certification & Training](certification/) | Verified training, assessment evidence, and certification preparation |
-| [Final Practicum](final-practicum/) | Supervised lab work, project evidence, and professional reflection |
+| [Milestone 1](MILESTONE_1_Project_Brief_and_Data.md) | Client problem, source-backed purpose, starting data, and how to run V1.0 |
+| [Milestone 2](MILESTONE_2_Core_Feature_and_Validation.md) | Python page generation, sample behavior, and the early identifier limitation |
+| [Milestone 3](MILESTONE_3_Client_Usability.md) | Photographs, both-room directory, browser controls, and validation |
+| [Milestone 4](MILESTONE_4_Final_Release_and_Handoff.md) | Final handoff, reflection, maintenance, and portfolio entry |
 
+The course combines Milestones 1 and 2 in one assignment. They are separate write-ups here so the project brief and core-feature explanation are easy to find. [Prepared release notes](RELEASE_NOTES.md) are included for the assignment's required `v1.0` release.
 
-## National Cyber League — Cyber Skyline Competitions
+## Version History
 
-Participated in four National Cyber League (NCL) competitions during Fall 2025 and Spring 2026. Official certificates and scouting reports document both individual and team performance in authorized cybersecurity challenges.
+| Development version | What changed |
+| --- | --- |
+| V1.0 | Starting inventory and basic CSV-to-HTML generator, before the completed photo-supported pages and directory |
+| V2.0 | On November 30, Cameron added the JL357 pictures and tagged the room using TinyURL and his Nelco printer. On December 4, we finished the code together, inventoried JL354, and deployed its pages with model pictures. |
+| V3.0 | On December 10, we finished tagging JL354 and built a searchable directory for both rooms on our GitHub portfolios. |
 
-| Competition | National result | Percentile |
-|---|---:|---:|
-| Spring 2026 Team — Royal Flush | 229 of 3,634 | 94th |
-| Fall 2025 Team — HockingCyberHawks | 435 of 4,214 | 90th |
-| Fall 2025 Individual | 2,081 of 7,873 | 74th |
-| Spring 2026 Individual | 2,673 of 7,010 | 62nd |
+## Test Results
 
-Areas practiced include open-source intelligence (OSINT), password security, cryptography, log analysis, and network traffic analysis. Team results reflect shared performance, not individual rankings.
+The [original classroom test record](MILESTONE_2_Core_Feature_and_Validation.md#original-classroom-test-record) covers the November 16 owner-field error and retry, followed by the November 23 lab session when we ran the generator and got the HTML pages.
 
-**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber_Skyline/)**
+The original V1.0 generator was run unchanged during the December 11 documentation review. These checks record that review and distinguish the early identifier limitation from the completed V3.0 directory.
 
-## Selected Training & Recognition
+| Check or input |Expected result | Actual result | Result |
+| --- | --- | --- | --- |
+| Run `python main.py` with the supplied CSV | Program finishes and prints creation messages | Completed with exit code 0 | Pass |
+| Read the CSV header | Recognize the five inventory fields | All five fields were recognized | Pass |
+| Start without an output folder in the review copy | Create `docs` | Folder was created | Pass |
+| Process `PC-001` | Create its asset page | `PC-001.html` was created | Pass |
+| Read the `PC-001` record | Show Alienware Aurora R8 | Model appears in the generated page | Pass |
+| Check the equipment type | Show PC | PC appears in the generated page | Pass |
+| Check the room | Show JL357 | JL357 appears in the generated page | Pass |
+| Check the department | Show Cybersecurity | Department appears in the generated page | Pass |
+| Inspect page structure | Include HTML, UTF-8, and viewport metadata | Required elements are present | Pass |
+| Compare row count with unique output filenames | One unique page for each row | 74 rows produced 73 files because `MI-014` repeats | Known V1.0 limitation |
 
-- **Phi Theta Kappa** honor society member.
-- **Mastercard Cybersecurity Job Simulation (Forage)** — completed October 2026; included phishing-simulation planning and interpretation.
-- **AWS Certified Cloud Practitioner (CLF-C02) official practice exam** — training/practice completion; **not** an AWS certification.
-- Continuing coursework and independent learning in networking, cybersecurity, incident response, and governance.
+### V3.0 Directory Verification
 
-Credentials are identified as completed, in progress, or planned; simulation certificates are not represented as employment or professional certifications.
+The team reported successful final project tests. File and screenshot verification supports the following implementation checks.
 
-## Technical Areas
+| Check | Expected result |Evidence or actual result |
+| --- | --- | --- |
+| Directory coverage | Include both rooms | 82 JL354 pages and 75 JL357 pages are indexed |
+| Directory total | Show the combined page count | 157 appears in the directory and screenshot |
+| Asset links | Point to supplied pages | All directory asset targets resolve in the supplied files |
+| Image paths | Point to supplied image files when an image is referenced | No missing local image references were found in the 157 pages |
+| Room lookup | Search room text | Room is one of the five searchable columns |
+| Asset/model lookup | Search identifiers and equipment names | Both columns are included in the search |
+| Letter case | Treat uppercase and lowercase alike | The search lowercases the query and row text |
+| Extra spaces | Ignore leading and trailing spaces | The query is trimmed before matching |
+| No matches | Explain that nothing matched | A no-results message is included |
+| Clear search | Restore all records | Empty text matches every row in the search logic |
+| Preview | Show the selected asset page | Preview controls and an embedded asset page appear in the screenshots |
+| Direct record display | Show the image and equipment details | The `354-CH-001` screenshot shows the chair image, model, type, room, and department |
 
-**Networking:** TCP/IP, VLANs, subnetting, Cisco Packet Tracer, DNS, DHCP, switching, routing, and ACL testing.  
-**Security:** Incident-response fundamentals, access control, network segmentation, vulnerability analysis, risk assessment, and security policy.  
-**Systems & tools:** Windows Server, Linux, AWS EC2, nginx, IIS, Wireshark, VirtualBox, Nmap, Git/GitHub, and technical documentation.  
-**Programming & automation:** Python fundamentals, CSV processing, HTML generation, Bash and PowerShell health checks, and structured inventory documentation.  
-**Governance:** NIST CSF 2.0 mapping, AI-use considerations, privacy, ethics, and organizational accountability.
+## User Test
 
-My skills continue to develop through formal coursework, guided labs, independent practice, and review. Recent coursework includes Python programming, server administration, and security operations analysis; project completion and certification status are represented separately.
+The project was built and tested collaboratively by James Jordon and Cameron Shellenbarger. A separate classmate's three-task observation and their specific feedback are not contained in the supplied archives. That observation should be attached from the actual session rather than attributed to Cameron, who helped write the project. The private completion record included with these write-ups provides a place to transcribe that evidence.
 
-## How I Document Projects
+## Service Learning Reflection
 
-For substantial work, I aim to show **the problem, the environment, the approach, the evidence, the result, the limitations, and the next improvement**. I distinguish simulated behavior from production capabilities and do not treat a blocked ping as proof of comprehensive security.
+This project addresses a practical need for people who use and maintain shared equipment. An instructor or lab worker should be able to identify an item and reach its record without knowing how the program was written. Building the labels and directory made us think about that experience from the user's side: a recognizable item, a readable label, a direct link, and useful information once the page opens.
 
-## Career Interests
+The work connects directly to IT support and cybersecurity asset management. Consistent identifiers, accurate locations, working references, and clear handoff instructions all matter when someone else depends on your records. We also learned that a successful webpage and a current inventory are separate responsibilities. The software can display a record correctly while the underlying equipment information still needs a physical check.
 
-I am interested in opportunities in **SOC/security analysis, incident response, network and systems administration, IT support, and cybersecurity governance** where I can contribute, learn from experienced professionals, and grow through hands-on responsibility.
+## Attribution and AI Use
 
-**[Explore career materials →](career-materials/)**
+James T. Jordon and Cameron Shellenbarger collaborated on the project. James found equipment-model pictures online. The team used AI to give the downloaded images a white background before adding them to the HTML pages. Cameron supplied the shared directory and file-library site kit, with AI-assisted website integration. ChatGPT assisted with this documentation, which was checked against the supplied archives, Python files, CSV data, screenshots, and photographs. The milestone write-ups distinguish file-based verification from team-reported tests and do not supply invented user feedback or GitHub workflow history.
 
-## Security, Privacy & Attribution
+## Adding These Documents to the Repository
 
-This public portfolio contains work from authorized academic or practice environments. Sensitive information, credentials, confidential records, and private third-party data should not be published. AI tools have assisted with research, troubleshooting, document organization, and editing; I remain responsible for verifying claims, documenting actual results, and accurately describing my contributions. The AVMC hospital is fictional and the simulation is not a claim of production deployment or regulatory certification.
-
----
-
-**James Jordon** · Cybersecurity & Network Systems  
-[GitHub Profile](https://github.com/jjordon237) · [Portfolio Repository](https://github.com/jjordon237/CYBR-2600-Professional-Portfolio)
+Keep the Markdown files and their accompanying images together in the project folder so the photos display correctly. Use this README in the asset-tagging project documentation folder; it is not intended to replace the portfolio's top-level homepage. The Word copies are editable companion documents. Blackboard asks for repository, pull-request, Release, and Playbook links as applicable, rather than uploaded PDF or ZIP submissions.

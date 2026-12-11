@@ -6,6 +6,7 @@ title: James Jordon | Cybersecurity Portfolio
 <div align="center">
 
 <h1>James Jordon</h1>
+<p><a href="projects/avmc-hospital-network-capstone/"><img src="projects/avmc-hospital-network-capstone/Week%2008/images/avmc-logo.png" width="250" alt="Appalachian Valley Medical Center capstone"></a></p>
 <h3>CYBERSECURITY &amp; NETWORK SYSTEMS</h3>
 <p><strong>Security Analysis · Incident Response · Network Infrastructure · Governance &amp; Risk</strong></p>
 <p>
@@ -16,7 +17,7 @@ title: James Jordon | Cybersecurity Portfolio
 </p>
 <p><strong>Hocking College</strong> · A.A.S. Cybersecurity &amp; Network Systems (expected December 2026)</p>
 <p><strong>Ohio University</strong> · B.A. Psychology</p>
-<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="projects/pdf-download-investigation/">PDF Investigation</a> · <a href="asset-tagging/index.html">Asset Directory</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="#selected-technical-projects">Technical Projects</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
+<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="projects/pdf-download-investigation/">PDF Investigation</a> · <a href="asset-tagging/index.html">Asset Directory</a> · <a href="#asset-tagging-milestones">Asset Tagging Milestones</a> · <a href="projects/asset%20tagging/USER_GUIDE.html">User Guide</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/Cyber_Skyline_index.html">Cyber Skyline / NCL</a> · <a href="career-materials/">Career Materials</a> · <a href="technical-work/">Technical Projects</a> · <a href="https://github.com/jjordon237/CYBR-2600-Professional-Portfolio">GitHub</a></p>
 
 </div>
 
@@ -27,6 +28,27 @@ title: James Jordon | Cybersecurity Portfolio
 I am a cybersecurity and network systems student preparing for entry-level opportunities in security operations, network administration, incident response, and IT support. I bring an interdisciplinary background in psychology, education, social services, and operations to technical problem-solving. My work emphasizes practical testing, clear documentation, responsible decision-making, and the human consequences of security controls.
 
 This portfolio presents selected **academic simulations**, **supervised hands-on IT experience**, and **professional-development activities**. Projects are documented with their objectives, technical approach, evidence, outcomes, and limitations.
+
+## Asset Tagging Milestones
+
+Cameron Shellenbarger and I inventoried equipment in Hocking College’s JL354 and JL357 labs. We used Python to turn CSV rows into individual asset pages. In the lab, a QR label opens the record on a phone. From either portfolio, the searchable directory lets staff look up the same item by ID, model, or room.
+
+[Search the 157 asset records](asset-tagging/index.html) · [Project overview](projects/asset%20tagging/index.html) · [User guide](projects/asset%20tagging/USER_GUIDE.html) · [Release notes](projects/asset%20tagging/RELEASE_NOTES.html)
+
+- [1. Project brief and inventory](projects/asset%20tagging/MILESTONE_1_Project_Brief_and_Data.html)
+- [2. Page generator and classroom tests](projects/asset%20tagging/MILESTONE_2_Core_Feature_and_Validation.html)
+- [3. QR labels and the two-room directory](projects/asset%20tagging/MILESTONE_3_Client_Usability.html)
+- [4. Final release and client handoff](projects/asset%20tagging/MILESTONE_4_Final_Release_and_Handoff.html)
+
+[See the lab photos and screenshots](projects/asset%20tagging/IMAGE_INDEX.html) · [Browse the source files and CSVs](asset-tagging/files.html?folder=coursework%2FAssetTagging)
+
+<form action="asset-tagging/index.html#asset-list" method="get" role="search">
+    <label for="homepage-asset-search"><strong>Find an asset</strong></label>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
+      <input id="homepage-asset-search" type="search" name="q" placeholder="Try 354-CH-001, Monitor, or JL357" style="flex:1;min-width:200px;padding:8px;">
+      <button type="submit" style="padding:8px 14px;cursor:pointer;">Search assets</button>
+    </div>
+  </form>
 
 ## Featured Project: Appalachian Valley Medical Center (AVMC)
 
@@ -64,26 +86,6 @@ Investigated a reproducible download problem in the ChatGPT document viewer usin
 
 **[Explore the PDF download investigation and evidence →](projects/pdf-download-investigation/)**
 
-## Python Asset Tagging & Inventory Management
-
-**Collaborative equipment inventory prototype — Python Essentials | Fall 2026**
-
-Explore the equipment directory developed with Cameron Shellenbarger. Search the supplied asset records by ID, name, equipment type, room, or department. Open individual mobile-friendly asset pages, copy their direct URLs for QR labels, or browse the project source and CSV files. The web directory is adapted from Cameron's AI-assisted site kit.
-
-<div class="asset-home-card" style="border:1px solid #a8b3c0;border-radius:8px;padding:18px;margin:16px 0;">
-  <p><strong>157 included asset pages · Two laboratories · Six equipment categories</strong></p>
-  <p><a href="asset-tagging/index.html"><strong>Open searchable asset directory →</strong></a> · <a href="asset-tagging/files.html?folder=coursework%2FAssetTagging">Browse project file library →</a></p>
-  <form action="asset-tagging/index.html#asset-list" method="get" role="search">
-    <label for="homepage-asset-search"><strong>Find an asset</strong></label>
-    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
-      <input id="homepage-asset-search" type="search" name="q" placeholder="Try 354-CH-001, Monitor, or JL357" style="flex:1;min-width:200px;padding:8px;">
-      <button type="submit" style="padding:8px 14px;cursor:pointer;">Search assets</button>
-    </div>
-  </form>
-</div>
-
-The 157 directory pages include three records not yet present in the supplied CSVs. Counts represent supplied records, not a completed physical audit. Live deployment and physical QR-label validation remain separate checks.
-
 ## Supervised Practicum: Computer Lab Infrastructure
 
 Participated in the redesign and physical deployment of **two Hocking College computer labs**, including workstation relocation, installation and connection of Alienware systems, cable organization, and functional verification. The practicum connects classroom networking concepts to real equipment handling, deployment discipline, troubleshooting, and documentation.
@@ -94,21 +96,6 @@ The portfolio will include verified deployment evidence and final workstation ou
 
 ## Selected Technical Projects
 
-### Python Asset Tagging & Inventory Management
-
-**Collaborative academic project — Python Essentials | Fall 2026**
-
-Collaborated with Cameron Shellenbarger to develop an asset identification and inventory prototype for two Hocking College cybersecurity laboratories. The project connects physical equipment inventory with structured data and automated documentation, creating a foundation for QR-code-based identification.
-
-- Created an inventory covering 154 asset records across the corrected project archives and five equipment categories.
-- Used Python, CSV data, and HTML generation to produce individual mobile-friendly equipment pages.
-- Incorporated equipment imagery and stable asset identifiers to support identification and documentation.
-- Reviewed inventory consistency, missing pages, image references, and portability of file paths.
-
-**Status:** Prototype in development. Combined inventory reconciliation, interactive search, and end-to-end QR-code deployment remain to be verified. The inventory count reflects the project archives, not an independent audit or production deployment.
-
-**Contributors:** James Jordon and Cameron Shellenbarger. Individual contributions and course-required AI disclosures are documented separately as applicable.
-
 ### AWS Server Management & Infrastructure
 
 Configured and tested Amazon Linux 2023 and Windows Server 2022 EC2 environments in course labs. Documented nginx and IIS services, Windows share permissions, XFS and NTFS storage, network access controls, and Bash/PowerShell health checks. Compared expected behavior with observed results and documented troubleshooting and retesting. Backup and recovery work remains in progress.
@@ -117,13 +104,15 @@ Configured and tested Amazon Linux 2023 and Windows Server 2022 EC2 environments
 
 Developed academic SOC investigation and incident triage documentation, including an escalation playbook, evidence handling, and analyst handoffs. Emphasized scope, authorization, evidence-supported conclusions, and clear escalation decisions. These artifacts represent authorized coursework and simulations, not production incident-response engagements.
 
+[Read the SOC investigations and protocol evidence](https://github.com/jjordon237/CYBR-2600-Professional-Portfolio/blob/main/System%20Security/README.md)
+
 **[Explore the cybersecurity coursework and playbook →](https://github.com/jjordon237/Hocking-College-Cybersecurity-Playbook)**
 
 ## Additional Work & Evidence
 
 | Portfolio area | What it demonstrates |
 | --- | --- |
-| [National Cyber League / Cyber Skyline](Competitions/Cyber_Skyline/) | Four verified competition participations; individual and team scouting reports, OSINT, cryptography, and network analysis |
+| [National Cyber League / Cyber Skyline](Competitions/Cyber_Skyline/Cyber_Skyline_index.html) | Four verified competition participations; individual and team scouting reports, OSINT, cryptography, and network analysis |
 | [Technical Work](technical-work/) | Security labs, networking, troubleshooting, and technical documentation |
 | [Cybersecurity Coursework & Playbook](https://github.com/jjordon237/Hocking-College-Cybersecurity-Playbook) | Python coursework, server management, network security, and incident response artifacts |
 | [KC7 Cyber Investigations](k7-cyber/) | Investigation methods, log analysis, and evidence-based findings |
@@ -146,7 +135,7 @@ Participated in four National Cyber League (NCL) competitions during Fall 2025 a
 
 Areas practiced include open-source intelligence (OSINT), password security, cryptography, log analysis, and network traffic analysis. Team results reflect shared performance, not individual rankings.
 
-**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber_Skyline/)**
+**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber_Skyline/Cyber_Skyline_index.html)**
 
 ## Selected Training & Recognition
 

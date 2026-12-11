@@ -1,6 +1,7 @@
 <div align="center">
 
 <h1>James Jordon</h1>
+<p><a href="https://jjordon237.github.io/CYBR-2600-Professional-Portfolio/projects/avmc-hospital-network-capstone/"><img src="projects/avmc-hospital-network-capstone/Week%2008/images/avmc-logo.png" width="250" alt="Appalachian Valley Medical Center capstone"></a></p>
 <h3>CYBERSECURITY &amp; NETWORK SYSTEMS</h3>
 <p><strong>Security Analysis · Incident Response · Network Infrastructure · Governance &amp; Risk</strong></p>
 <p>
@@ -11,7 +12,7 @@
 </p>
 <p><strong>Hocking College</strong> · A.A.S. Cybersecurity &amp; Network Systems (expected December 2026)</p>
 <p><strong>Ohio University</strong> · B.A. Psychology</p>
-<p><a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
+<p><a href="README.md">Current portfolio overview</a> · <a href="README.md#asset-tagging-milestones">Asset tagging milestones</a> · <a href="projects/avmc-hospital-network-capstone/">AVMC Capstone</a> · <a href="final-practicum/">Practicum</a> · <a href="Competitions/Cyber_Skyline/">Cyber Skyline / NCL</a> · <a href="career-materials/">Career Materials</a> · <a href="https://github.com/jjordon237">GitHub</a></p>
 
 </div>
 
@@ -55,7 +56,7 @@ The portfolio will include verified deployment evidence and final workstation ou
 
 | Portfolio area | What it demonstrates |
 | --- | --- |
-| [National Cyber League / Cyber Skyline](Competitions/Cyber%20Skyline/) | Four verified competition participations; individual and team scouting reports, OSINT, cryptography, and network analysis |
+| [National Cyber League / Cyber Skyline](Competitions/Cyber_Skyline/) | Four verified competition participations; individual and team scouting reports, OSINT, cryptography, and network analysis |
 | [Technical Work](technical-work/) | Security labs, networking, troubleshooting, and technical documentation |
 | [KC7 Cyber Investigations](k7-cyber/) | Investigation methods, log analysis, and evidence-based findings |
 | [Forage Job Simulations](Forage/) | Employer-designed virtual tasks and completed simulation evidence |
@@ -77,7 +78,7 @@ Participated in four National Cyber League (NCL) competitions during Fall 2025 a
 
 Areas practiced include open-source intelligence (OSINT), password security, cryptography, log analysis, and network traffic analysis. Team results reflect shared performance, not individual rankings.
 
-**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber%20Skyline/)**
+**[Explore verified NCL certificates and scouting reports →](Competitions/Cyber_Skyline/)**
 
 ## Selected Training & Recognition
 
@@ -95,7 +96,7 @@ Credentials are identified as completed, in progress, or planned; simulation cer
 **Systems & tools:** Windows, Linux, Wireshark, VirtualBox, Nmap, Git/GitHub, and technical documentation.  
 **Governance:** NIST CSF 2.0 mapping, AI-use considerations, privacy, ethics, and organizational accountability.
 
-My skills continue to develop through formal coursework, guided labs, independent practice, and review. Python and advanced networking coursework are part of my upcoming studies.
+My skills continue to develop through formal coursework, guided labs, independent practice, and review. My Python project work includes the two-room lab asset directory.
 
 ## How I Document Projects
 
