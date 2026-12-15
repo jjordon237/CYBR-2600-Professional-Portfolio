@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Milestone 4: Final Release and Client Handoff"
+---
+
 # Milestone 4: Final Release and Client Handoff
 
 **Project:** Python Asset Tagging and Lab Asset Directory  
@@ -7,9 +12,9 @@
 
 ## The Finished Project
 
-On December 10, we finished tagging the remaining equipment in JL354. We also built the searchable directory for both rooms and added it to our GitHub portfolios. Someone standing in the lab can scan a tag. Someone away from the equipment can find the same record by searching for the asset ID, model, or room.
+On December 10, we finished tagging the remaining equipment in JL354. Cameron built the first searchable directory on his portfolio. We refined it together, and he helped me add our shared project files to my portfolio. Staff can search either copy by asset ID, model, or room.
 
-The final directory holds 157 equipment records. The QR labels point to individual pages, so staff can open one item directly. All 82 JL354 pages in the saved directory point to model images included with the site.
+The final directory holds 157 equipment records. Scanning a physical QR tag in JL354 or JL357 opens that asset’s page on Cameron’s site. All 82 JL354 pages in the saved directory point to model images included with the site.
 
 ## Final Directory Coverage
 
@@ -35,11 +40,11 @@ The guide follows our approved implementation: find a record, open its details, 
 
 Our final project tests passed. The screenshots show the working portfolio navigation, directory, embedded preview, and standalone asset page. The photographs show JL354 label preparation and labels attached to JL357 equipment, and the phone screenshot shows a mobile asset page. A dated test from the final tagged release is a separate release record and should identify the exact download used.
 
-![A JL357 mouse with its asset ID, room, and QR label](images/jl357-mouse-label.jpeg)
+![A JL357 mouse with its asset ID, room, and QR label](jl357-mouse-label.jpeg)
 
 *Figure 1. The MI-008 label on a Logitech G502 HERO connects a physical item to the asset-record workflow.*
 
-![A mobile browser displaying the KB-009 record](images/mobile-kb009-record.png)
+![A mobile browser displaying the KB-009 record](mobile-kb009-record.png)
 
 *Figure 2. The mobile view shows the Corsair K55 keyboard record, its image, room JL357, and owning department.*
 
@@ -57,7 +62,7 @@ The project also showed us how much everyday IT work depends on details that are
 
 ## Portfolio Entry
 
-**Python Asset Tagging and Lab Asset Directory:** A collaborative project with Cameron Shellenbarger that uses Python and CSV records to generate equipment webpages for labs JL354 and JL357. The completed portfolio directory adds search, previews, direct record links, equipment images, and a physical QR-label workflow.
+**Python Asset Tagging and Lab Asset Directory:** A collaborative project with Cameron Shellenbarger that uses Python and CSV records to generate equipment webpages for labs JL354 and JL357. Cameron built the first searchable directory. We refined it together and set up a working copy on each portfolio. The tags in both rooms open the asset pages on Cameron’s site.
 
 - [Project repository](https://github.com/jjordon237/CYBR-2600-Professional-Portfolio)
 - [Lab Asset Directory](https://jjordon237.github.io/CYBR-2600-Professional-Portfolio/asset-tagging/index.html)

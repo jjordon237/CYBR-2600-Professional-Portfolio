@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Week 04 Progress"
+---
+
 # AVMC Capstone - Week 4 Progress Report
 
 **Student:** James Jordon  

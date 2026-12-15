@@ -1,3 +1,8 @@
+---
+layout: default
+title: "AVMC AI Use Attribution and Verification Notes"
+---
+
 
 [AVMC AI Use Attribution and Verification Notes.md](https://github.com/user-attachments/files/32990347/AVMC.AI.Use.Attribution.and.Verification.Notes.md)
 <p align="center">

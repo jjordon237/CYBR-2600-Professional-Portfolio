@@ -1,3 +1,8 @@
+---
+layout: default
+title: "README"
+---
+
 <p align="center">
   <img src="/projects/avmc-hospital-network-capstone/Week%2008/images/avmc-logo.png" alt="Appalachian Valley Medical Center (AVMC) logo" width="400">
 </p>

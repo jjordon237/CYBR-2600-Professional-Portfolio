@@ -1,3 +1,8 @@
+---
+layout: default
+title: "AVMC Access Control Policy"
+---
+
 <p align="center">
   <img src="../images/avmc-logo.png"
        alt="Appalachian Valley Medical Center logo"

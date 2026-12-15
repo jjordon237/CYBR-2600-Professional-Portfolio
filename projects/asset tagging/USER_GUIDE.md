@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Lab Asset Directory: User Guide"
+---
+
 # Lab Asset Directory: User Guide
 
 The Lab Asset Directory helps you find and identify equipment recorded for rooms JL354 and JL357. You can search the directory, open an equipment page, and use its direct link for a QR label. Each record shows an asset ID, equipment name, type, room, and owning department; records with a supplied image also show that image.
@@ -33,9 +38,9 @@ Read the asset ID and room as well as the equipment picture. Some items share th
 
 ## Use a QR Label
 
-To use an existing label, open your phone's camera, point it at the QR code, and tap the link offered by the phone. Compare the page's ID and room with the printed label.
+To use a label in JL354 or JL357, open your phone’s camera, point it at the QR code, and tap the link. The asset page opens on Cameron Shellenbarger’s site. You can also search for the same asset in James Jordon’s portfolio directory. Compare the page's ID and room with the printed label.
 
-To prepare a new label, open the hosted directory and choose **Copy link** beside the correct asset. Paste it into your label-printing workflow, using your established link shortener if needed. Print the asset ID and room alongside the QR code, then check that the printed code opens the intended page. If automatic copying is blocked, select and copy the URL shown by the directory's fallback field.
+For a replacement label that points to the same site as the installed tags, open Cameron’s hosted directory and choose **Copy link** beside the correct asset. The button copies a link from whichever portfolio you’re viewing. Paste it into your label-printing workflow, using your established link shortener if needed. Print the asset ID and room alongside the QR code, then check that the printed code opens the intended page. If automatic copying is blocked, select and copy the URL shown by the directory's fallback field.
 
 Use a hosted URL in a physical label. A local preview address works only on the computer running that preview. Keep an existing record's filename and folder unchanged when updating its information so that its printed QR link continues to work.
 

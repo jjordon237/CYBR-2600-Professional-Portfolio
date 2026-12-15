@@ -109,7 +109,7 @@ The project reinforced a repeatable engineering method: **configure → test →
 | Tool evidence and validation | [Week 8 Tool Evidence](Week%2008/Tool%20Evidence/) |
 | Peer feedback and AI attribution | [Week 8 Feedback and AI Notes](Week%2008/Feedback%20and%20AI%20Notes/) |
 | Topology and test screenshots | [Week 8 images](Week%2008/images/) |
-| Full eight-week project history | [Week 01](Week%2001/) · [Week 02](Week%2002/) · [Week 03](Week%2003/) · [Week 04](Week%2004/) · [Week 05](Week%2005/) · [Week 06](Week%2006/) · [Week 07](Week%2007/) · [Week 08](Week%2008/) |
+| Available project history (Weeks 4–8) | [Week 04](Week%2004/Week%2004%20Progress.html) · [Week 05](Week%2005/Week%2005%20Progress.html) · [Week 06](Week%2006/WEEK%2006_PROGRESS.html) · [Week 07](Week%2007/WEEK_07_PROGRESS.html) · [Week 08](Week%2008/) |
 
 **Project file:** `AVMC_Capstone_James_Jordon_v6.0_Week_8_Final.pkt` (see Week 8 Packet Tracer directory).
 

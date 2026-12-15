@@ -1,3 +1,8 @@
+---
+layout: default
+title: "AVMC Acceptable Use Policy"
+---
+
 <p align="center">
   <img src="../images/avmc-logo.png"
        alt="Appalachian Valley Medical Center logo"

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "README"
+---
+
 [README.md](https://github.com/user-attachments/files/32989660/README.md)
 # Feedback and AI Notes — Pending Completion
 

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "AVMC Incident Response Policy Feedback Record"
+---
+
 # AVMC Incident Response Policy Feedback Record
 
 This folder records the external feedback required by **Apply: Defend the Company - Part 4**.

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "README"
+---
+
 [README (3).md](https://github.com/user-attachments/files/32886060/README.3.md)
 # AVMC Week 4 Evidence Images
 
@@ -19,6 +24,6 @@ Screenshots in this folder may include:
 - Native VLAN mismatch and STP troubleshooting
 - Final `show interfaces trunk` verification
 
-These screenshots support the accompanying [`WEEK_4_PROGRESS.md`](../WEEK_4_PROGRESS.md) project log and are retained to show the actual configuration and troubleshooting process rather than only the final working state.
+These screenshots support the accompanying [`WEEK_4_PROGRESS.md`](../Week%2004%20Progress.html) project log and are retained to show the actual configuration and troubleshooting process rather than only the final working state.
 
 > **Project file:** `AVMC_Capstone_James Jordon_v1.0.pkt`

@@ -1,6 +1,11 @@
+---
+layout: default
+title: "AVMC After Action Report"
+---
+
 [AVMC Ransomware Tabletop After Action Report.md](https://github.com/user-attachments/files/32989668/AVMC.Ransomware.Tabletop.After.Action.Report.md)
 <p align="center">
-  <img src="images/avmc-logo.png" alt="Appalachian Valley Medical Center (AVMC) logo" width="400">
+  <img src="../images/avmc-logo.png" alt="Appalachian Valley Medical Center (AVMC) logo" width="400">
 </p>
 # Ransomware Tabletop Exercise
 

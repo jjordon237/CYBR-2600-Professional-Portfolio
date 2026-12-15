@@ -90,7 +90,7 @@ I have also learned to document limitations honestly. A simulation can demonstra
 
 ## Continuing Development
 
-My near-term priorities are completing the remaining Forage simulations, preparing for the AWS Certified Cloud Practitioner examination, CompTIA A+ and SEC+ certification examinations, strengthening networking skills, and beginning formal Python coursework. I will continue refining this portfolio as new work and verified evidence become available.
+My near-term priorities are verifying the official AWS Certified Cloud Practitioner credential after passing the exam on December 14, 2026, continuing technical practice, and pursuing entry-level opportunities. I will continue refining this portfolio as new work and verified evidence become available.
 
 ## Presentation and Defense
 

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "README"
+---
+
 [README.md](https://github.com/user-attachments/files/32989651/README.md)
 # Week 8 Image Evidence
 

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Readme"
+---
+
 # System Security — Cybersecurity Playbook
 
 This page documents how I am building practical cybersecurity investigation skills through structured coursework, evidence review, and careful analyst reasoning. The materials are educational portfolio examples; they do not describe unauthorized testing or production incident response.
@@ -21,7 +26,7 @@ This artifact brings together investigative methods learned from three guided Fr
 | 4.2 — Through the Looking Glass | Authentication and identity activity | A username-only filter may miss related activity from the same IP or other accounts. |
 | 4.3 — Infected | Symantec and Windows event information | Antivirus messages and host summaries require corroboration before declaring compromise. |
 
-### [Artifact 2: Protocol Evidence and Diagnostic Playbook](./protocol-evidence-diagnostic-playbook.md)
+### [Artifact 2: Protocol Evidence and Diagnostic Playbook](./protocol-evidence-diagnostic-playbook-Artifact%202.md)
 
 **Primary Knowledge Area:** Connection Security (cross-referenced under System Security)  
 **Training Source:** Cisco NetAcad — Lab 2.4.8: Use Wireshark to Compare Telnet and SSH Traffic  
@@ -75,7 +80,7 @@ The linked protocol artifact explains how AI recommendations were checked agains
 System Security/
 ├── README.md
 ├── System_Security_Artifact_1.md
-├── protocol-evidence-diagnostic-playbook.md
+├── protocol-evidence-diagnostic-playbook-Artifact 2.md
 ├── quic-filter-verification.png
 └── quic-frame-177-verification.png
 ```
