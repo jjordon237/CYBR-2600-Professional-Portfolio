@@ -1,3 +1,8 @@
+---
+layout: default
+title: "README"
+---
+
 [README.md](https://github.com/user-attachments/files/32933378/README.md)
 # AVMC Week 6 Image Evidence
 

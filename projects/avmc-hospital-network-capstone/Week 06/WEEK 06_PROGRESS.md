@@ -1,3 +1,8 @@
+---
+layout: default
+title: "WEEK 06 PROGRESS"
+---
+
 # AVMC Capstone - Week 6 Progress Report
 
 **Project:** Appalachian Valley Medical Center (AVMC) Packet Tracer Capstone  

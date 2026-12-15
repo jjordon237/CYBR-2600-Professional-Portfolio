@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Week 05 Progress"
+---
+
 [WEEK_5_PROGRESS_UPDATED.md](https://github.com/user-attachments/files/32938779/WEEK_5_PROGRESS_UPDATED.md)
 
 # AVMC Capstone — Week 5 Progress Report (Updated)

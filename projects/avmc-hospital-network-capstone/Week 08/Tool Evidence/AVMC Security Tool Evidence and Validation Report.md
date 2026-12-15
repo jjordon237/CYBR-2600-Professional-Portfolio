@@ -1,3 +1,8 @@
+---
+layout: default
+title: "AVMC Security Tool Evidence and Validation Report"
+---
+
 <p align="center">
   <img src="../images/avmc-logo.png" alt="Appalachian Valley Medical Center (AVMC) logo" width="400">
 </p>

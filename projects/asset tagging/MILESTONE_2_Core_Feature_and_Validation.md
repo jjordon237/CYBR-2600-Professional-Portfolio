@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Milestone 2: Core Feature and Validation"
+---
+
 # Milestone 2: Core Feature and Validation
 
 **Project:** Python Asset Tagging and Lab Asset Directory
@@ -14,7 +19,7 @@ On November 23, Cameron and I stayed in the lab until 6:00 p.m. to finish Milest
 
 Our core feature turns one inventory row into one readable asset page. Once the equipment information is entered, Python handles the repetitive work of building the pages. That let us spend more time checking the information instead of writing the same HTML layout for every keyboard, mouse, monitor, and PC make and model.
 
-![JL357 CSV rows showing individual PC identifiers and model names](images/m2-jl357-inventory.png)
+![JL357 CSV rows showing individual PC identifiers and model names](m2-jl357-inventory.png)
 
 **Figure 1. Taking inventory in JL357.** The first rows list several Alienware Aurora R8 computers in JL357. They share a make and model, but each has its own asset ID. That let us keep track of which PC we were recording.
 
@@ -28,7 +33,7 @@ The program also uses pathlib.Path to work with files and folders. It creates th
 
 For example, the early JL357 inventory includes an Alienware Aurora R8 computer under PC-001. Running the generator creates a page with that ID, the computer model, the PC type, JL357 as its location, and Cybersecurity as its owner. The user sees a readable equipment record instead of a raw CSV row.
 
-![Python HTML template and the line that saves each file using its asset ID](images/m2-page-template.png)
+![Python HTML template and the line that saves each file using its asset ID](m2-page-template.png)
 
 **Figure 2. How a row becomes a webpage.** We used the same HTML layout for every item and let Python fill in the details from its row. The line near the bottom saves the page under the asset ID, which is how PC-001 gets its own file.
 
@@ -80,10 +85,10 @@ For JL354, filenames such as 354-KB-001.html distinguish the room's records from
 
 Once we had the HTML pages, I searched online for pictures of the equipment models while Cameron fixed and updated the code. We downloaded the pictures and used AI to give them a white background. On November 30, Cameron added the finished images to the JL357 pages. [Milestone 3](MILESTONE_3_Client_Usability.md) explains those changes and the later directory integration.
 
-![Printed MO-007 tag with room JL357 and a QR code on a monitor](images/m2-monitor-tag.jpeg)
+![Printed MO-007 tag with room JL357 and a QR code on a monitor](m2-monitor-tag.jpeg)
 
 **Figure 3. The label on monitor MO-007.** Cameron shortened the page link with TinyURL and used his Nelco printer to put the QR code, ID, and room on the tag. Someone standing in JL357 can read the tag or scan it to look up the monitor.
 
-![CH-001 asset page showing the RS Gaming chair photo, room JL354 and Cybersecurity owner](images/individual-asset-page.png)
+![CH-001 asset page showing the RS Gaming chair photo, room JL354 and Cybersecurity owner](individual-asset-page.png)
 
 **Figure 4. A picture for chair CH-001.** In the JL354 generator, we matched the model name “RS Gaming” to the file RS-Gaming.png. That puts the model photo above the chair’s details when someone opens its page.

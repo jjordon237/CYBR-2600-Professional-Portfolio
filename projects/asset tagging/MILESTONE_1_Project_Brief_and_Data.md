@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Milestone 1: Project Brief and Starting Data"
+---
+
 # Milestone 1: Project Brief and Starting Data
 
 **Project:** Python Asset Tagging and Lab Asset Directory  
@@ -64,23 +69,22 @@ This stage gave us a consistent inventory format and a clear purpose for the pro
 
 ## From the inventory to a keyboard page
 
-![Rows for JL357 computers and keyboards in assets.csv](images/starting-inventory-csv.png)
+![Rows for JL357 computers and keyboards in assets.csv](starting-inventory-csv.png)
 
 **Figure 1. The lab inventory.** KB-001 and KB-002 are both Corsair K55 keyboards in JL357. We gave each one its own row and asset ID so we could tell them apart.
 
-![The CSV reader and five asset fields near the top of main.py](images/python-generator-overview.png)
+![The CSV reader and five asset fields near the top of main.py](python-generator-overview.png)
 
 **Figure 2. Reading each row.** Near the top of main.py, Python opens assets.csv and reads the column names. That lets us pull the ID, model, type, room, and owner from each row.
 
-![The HTML template and file-saving lines in main.py](images/python-generator-editor.png)
+![The HTML template and file-saving lines in main.py](python-generator-editor.png)
 
 **Figure 3. Saving a page for each item.** At the bottom of the same script, Python uses the asset ID to name the file it saves. That’s how the row for KB-001 becomes docs/KB-001.html.
 
-![HTML source for KB-001 with a Corsair K55 image reference and the asset details](images/kb001-html-source.png)
+![HTML source for KB-001 with a Corsair K55 image reference and the asset details](kb001-html-source.png)
 
 **Figure 4. Adding the keyboard photo.** In the later version of KB-001.html, the image line points to a Corsair K55 photo. Just below it are the details someone can check in the lab, including the room (JL357) and the owner (Cybersecurity).
 
 ## Collaboration and AI Use
 
 James T. Jordon and Cameron Shellenbarger collaborated on the project. ChatGPT helped organize and draft this write-up; the descriptions were checked against our supplied Python files and data. Earlier code assistance is documented separately through the course commit disclosures.
-

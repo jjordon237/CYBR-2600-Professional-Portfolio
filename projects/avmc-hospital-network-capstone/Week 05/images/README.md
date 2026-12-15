@@ -1,3 +1,8 @@
+---
+layout: default
+title: "README"
+---
+
 [AVMC_Week5_Images_README.md](https://github.com/user-attachments/files/32890300/AVMC_Week5_Images_README.md)
 # AVMC Week 5 Evidence Images
 
@@ -44,7 +49,7 @@ Screenshots are numbered in the approximate order of the Week 5 build and verifi
 12_core_final_routing_pings_default_route.png
 ```
 
-These images support the accompanying [`WEEK_5_PROGRESS.md`](../WEEK_5_PROGRESS.md) build log and the Week 5 DOCX progress report.
+These images support the accompanying [`WEEK_5_PROGRESS.md`](../Week%2005%20Progress.html) build log and the Week 5 DOCX progress report.
 
 > **Packet Tracer project:** `AVMC_Capstone_James Jordon_v1.0.pkt`
 

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Milestone 3: Making the Asset Directory Usable"
+---
+
 # Milestone 3: Making the Asset Directory Usable
 
 **Project:** Python Asset Tagging and Lab Asset Directory  
@@ -28,13 +33,13 @@ The website uses generated HTML records. Editing a CSV is the start of an update
 
 ## Using the Finished Directory
 
-On December 10, we built one searchable directory for JL354 and JL357 and put it on both portfolios. Visitors can search by asset ID, equipment name, type, room, or owner. Typing `JL354` narrows the list to that room. Typing part of a model name narrows it to matching records. The search ignores letter case and spaces at the beginning or end of the query. Clearing the search brings the full list back.
+Cameron built the first searchable directory on his portfolio. We refined it together, and he helped me add our shared project files to my portfolio. By December 10, both copies covered JL354 and JL357. Visitors can search by asset ID, equipment name, type, room, or owner. Typing `JL354` narrows the list to that room. Typing part of a model name narrows it to matching records. The search ignores letter case and spaces at the beginning or end of the query. Clearing the search brings the full list back.
 
 Each row has three useful actions. **Preview** opens the record inside the directory page. **Open page** opens the individual asset webpage. **Copy link** copies that record's full URL so it can be used for a QR label. If the browser blocks automatic copying, the page provides a field where the link can be selected and copied manually.
 
 Our approved implementation uses these browser controls to find and open records. The search matches text in the directory; it does not interpret conversational questions or calculate class-readiness shortages. For example, use `chair` to find chair records rather than expecting a calculated answer to “How many chairs are ready for a class?”
 
-![The combined directory with its search field, asset records, and page controls](images/searchable-inventory.png)
+![The combined directory with its search field, asset records, and page controls](searchable-inventory.png)
 
 *Figure 1. The V3.0 directory displays 157 asset pages and provides search, preview, open-page, and copy-link controls.*
 
@@ -59,9 +64,9 @@ Our final project tests passed. The checks below describe additional verificatio
 
 ## Physical Labels and Mobile Use
 
-The printed ID and room are readable without a phone. Scanning the code opens the record with the make or model, location, and owning department. Our photographs show labels on a JL357 mouse, keyboard, monitor, and PC, along with printed JL354 keyboard labels. The phone screenshot shows the `KB-009` record with its Corsair K55 image and JL357 information. These examples show both the equipment-labeling work and the mobile record view.
+The printed ID and room are readable without a phone. Scanning an installed tag in either room opens the matching asset page on Cameron’s site. The page shows the make or model, location, and owning department. Our photographs show labels on a JL357 mouse, keyboard, monitor, and PC, along with printed JL354 keyboard labels. The phone screenshot shows the `KB-009` record with its Corsair K55 image and JL357 information. These examples show both the equipment-labeling work and the mobile record view.
 
-![Printed JL354 keyboard labels beside lab equipment](images/jl354-keyboard-labels.jpeg)
+![Printed JL354 keyboard labels beside lab equipment](jl354-keyboard-labels.jpeg)
 
 *Figure 2. Printed labels for KB-001, KB-002, and KB-003 include the room JL354 and a QR code for each record.*
 

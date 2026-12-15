@@ -38,7 +38,7 @@ Work is labeled accurately as an **academic simulation**, **practice lab**, or *
 
 **Systems and documentation:** Windows, Linux, VirtualBox, Git/GitHub, technical reports, evidence organization, and change documentation.
 
-These tools represent areas of coursework or practice; individual projects provide the evidence for specific accomplishments. Python and advanced networking are upcoming areas of formal study rather than completed course competencies.
+These tools represent areas of coursework or practice; individual projects provide the evidence for specific accomplishments. Python, Bash and PowerShell were used in completed academic projects; see the asset inventory and hybrid server recovery case studies.
 
 ## How Technical Work Is Documented
 
@@ -51,6 +51,11 @@ For each substantial lab or project, I aim to record:
 5. **Limitations and next steps** — what the evidence does not prove and what remains to be improved.
 
 **Example:** AVMC's recovery VLAN initially allowed routed communication with production systems. The project documents that finding, the subsequent bidirectional ACL changes, and the resulting deny counters. This demonstrates selected network-access enforcement, not actual immutable storage or comprehensive ransomware protection.
+
+## Additional completed academic projects
+
+- [Hybrid AWS server backup and recovery](../projects/hybrid-server-recovery/)
+- [QR asset inventory](../projects/asset%20tagging/)
 
 ## Future Technical Entries
 

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "WEEK 07 PROGRESS"
+---
+
 [WEEK_7_PROGRESS.md](https://github.com/user-attachments/files/32981431/WEEK_7_PROGRESS.md)
 # AVMC Capstone - Week 7 Progress Report
 

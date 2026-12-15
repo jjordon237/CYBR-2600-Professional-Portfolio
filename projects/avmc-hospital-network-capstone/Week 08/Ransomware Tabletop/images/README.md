@@ -1,3 +1,8 @@
+---
+layout: default
+title: "README"
+---
+
 # AVMC | Ransomware Tabletop — Image Evidence
 
 **Appalachian Valley Medical Center**  
@@ -49,7 +54,7 @@ The screenshots demonstrate selected network configurations and connectivity out
 
 ## Project Navigation
 
-[Return to AVMC Capstone](../../README.md)
+[Return to AVMC Capstone](../../index.html)
 
 ---
 
